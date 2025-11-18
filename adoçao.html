@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Adoção de Gatos — Encontre seu novo amigo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f7f9fb;
+      --card:#ffffff;
+      --accent:#FF6B6B;
+      --muted:#6b7280;
+      --shadow: 0 6px 18px rgba(16,24,40,0.06);
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#ffffff);color:#102a43}
+    header{display:flex;align-items:center;justify-content:space-between;padding:28px 6%;}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,#ffd6d6,#ffdbe6);display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff}
+    h1{font-family:'Poppins',sans-serif;margin:0;font-size:20px}
+    p.lead{margin:4px 0 0;color:var(--muted);font-size:14px}
+
+    main{display:grid;grid-template-columns:1fr 420px;gap:32px;padding:24px 6%;align-items:start}
+
+    /* Card list */
+    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .pet{background:var(--card);border-radius:14px;padding:14px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:flex-start}
+    .pet img{width:120px;height:120px;object-fit:cover;border-radius:10px}
+    .pet .info{flex:1}
+    .pet h3{margin:0;font-size:16px}
+    .pet .meta{color:var(--muted);font-size:13px;margin-top:6px}
+    .pet .tags{margin-top:10px;display:flex;gap:8px}
+    .tag{background:#f1f5f9;padding:6px 8px;border-radius:999px;font-size:12px;color:#374151}
+    .cta{margin-top:12px}
+    .btn{background:var(--accent);color:white;padding:8px 12px;border-radius:10px;border:none;cursor:pointer;font-weight:600}
+
+    /* Sidebar */
+    aside{position:sticky;top:24px}
+    .filters{background:var(--card);padding:18px;border-radius:12px;box-shadow:var(--shadow)}
+    .filters h4{margin:0 0 12px 0}
+    .filter-row{display:flex;gap:8px;flex-wrap:wrap}
+    .filter{background:#fff;border:1px solid #eef2f7;padding:8px 10px;border-radius:10px;font-size:13px}
+    .search{display:flex;gap:8px;margin-top:12px}
+    .search input{flex:1;padding:10px;border-radius:10px;border:1px solid #e6eef6}
+    .hero{background:linear-gradient(90deg,#fff8f8,#ffffff);padding:20px;border-radius:14px;margin-bottom:18px;box-shadow:var(--shadow)}
+    .hero h2{margin:0 0 6px 0}
+    .hero p{margin:0;color:var(--muted)}
+
+    footer{padding:24px 6%;text-align:center;color:var(--muted);font-size:13px}
+
+    /* Responsive */
+    @media (max-width:980px){main{grid-template-columns:1fr;}.cards{grid-template-columns:1fr}.logo{width:44px;height:44px}.pet img{width:100px;height:100px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">🐾</div>
+      <div>
+        <h1>Adoção Gatinhos</h1>
+        <p class="lead">Encontre o companheiro perfeito — contato, história e informações em um só lugar</p>
+      </div>
+    </div>
+    <nav>
+      <button class="btn">Quero Ajudar</button>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <div class="cards">
+        <!-- Pet 1 -->
+        <article class="pet">
+          <img src="https://libreshot.com/wp-content/uploads/2018/02/cute-kitten-portrait.jpg" alt="Gato listrado">
+          <div class="info">
+            <h3>Tom — 1 ano</h3>
+            <div class="meta">Sexo: Macho • Porte: Médio • Castrado</div>
+            <p class="meta">Tom é um gatinho curiosíssimo que adora brincar com caixas e ama colo.</p>
+            <div class="tags">
+              <span class="tag">Vacinado</span>
+              <span class="tag">Socializado</span>
+            </div>
+            <div class="cta"><button class="btn">Adotar</button></div>
+          </div>
+        </article>
+
+        <!-- Pet 2 -->
+        <article class="pet">
+          <img src="gato.jpg" alt="Gato laranja">
+          <div class="info">
+            <h3>Luna — 6 meses</h3>
+            <div class="meta">Sexo: Fêmea • Porte: Pequeno • Castrada</div>
+            <p class="meta">Doce e tranquila, ótima para apartamentos e convive bem com crianças.</p>
+            <div class="tags">
+              <span class="tag">Microchip</span>
+              <span class="tag">Pulverizada</span>
+            </div>
+            <div class="cta"><button class="btn">Adotar</button></div>
+          </div>
+        </article>
+
+        <!-- Pet 3 -->
+        <article class="pet">
+          <img src="https://images.unsplash.com/photo-1543852786-1cf6624b9987?auto=format&fit=crop&w=800&q=60" alt="Gato cinza">
+          <div class="info">
+            <h3>Oliver — 2 anos</h3>
+            <div class="meta">Sexo: Macho • Porte: Grande • Castrado</div>
+            <p class="meta">Alegre e brincalhão, adora pegar brinquedos de pelúcia.</p>
+            <div class="tags">
+              <span class="tag">Amigável</span>
+              <span class="tag">Vacinado</span>
+            </div>
+            <div class="cta"><button class="btn">Adotar</button></div>
+          </div>
+        </article>
+
+        <!-- Pet 4 -->
+        <article class="pet">
+          <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=800&q=60" alt="Gato branco">
+          <div class="info">
+            <h3>Mia — 8 meses</h3>
+            <div class="meta">Sexo: Fêmea • Porte: Pequeno • Castrada</div>
+            <p class="meta">Carinhosa e ronrona alto — adora cochilar no sofá.</p>
+            <div class="tags">
+              <span class="tag">Boa com outros animais</span>
+              <span class="tag">Higienizada</span>
+            </div>
+            <div class="cta"><button class="btn">Adotar</button></div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Mais ações -->
+      <div style="margin-top:18px;display:flex;gap:12px;align-items:center">
+        <button class="btn">Ver todos</button>
+        <button class="btn" style="background:#4b5563">Salvar Favoritos</button>
+      </div>
+    </section>
+
+    <aside>
+      <div class="hero">
+        <h2>Adote com responsabilidade</h2>
+        <p>Leve em conta tempo, custos e carinho — escolha um amigo para a vida toda.</p>
+      </div>
+
+      <div class="filters">
+        <h4>Filtros</h4>
+        <div class="filter-row">
+          <div class="filter">Fêmea</div>
+          <div class="filter">Macho</div>
+          <div class="filter">Castrado</div>
+          <div class="filter">Filhote</div>
+        </div>
+        <div class="search">
+          <input placeholder="Pesquisar por nome, porte...">
+          <button class="btn">Buscar</button>
+        </div>
+      </div>
+
+      <div style="height:18px"></div>
+      <div class="filters">
+        <h4>Como adotar</h4>
+        <ol style="margin:0;padding-left:18px;color:var(--muted)">
+          <li>Preencha o formulário</li>
+          <li>Agende visita</li>
+          <li>Assine o termo de responsabilidade</li>
+        </ol>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    © 2025 Adoção Gatinhos • Feito com ❤️
+  </footer>
+</body>
+</html>
